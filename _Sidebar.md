@@ -1,4 +1,5 @@
 ## 入门指南
 - 环境搭建
   - ESP32
+    - [ESP32开发环境搭建(一)](https://github.com/xiaolongba/wireless-tech/wiki/ESP32%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA(%E4%B8%80))
   - nRF52840
