@@ -13,3 +13,4 @@
 - ESP32
   - [如何创建自己的第一个热点](https://github.com/xiaolongba/wireless-tech/wiki/%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E8%87%AA%E5%B7%B1%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AA%E7%83%AD%E7%82%B9)
   - [如何实现按键单击_长按_多击](https://github.com/xiaolongba/wireless-tech/wiki/%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0%E6%8C%89%E9%94%AE%E5%8D%95%E5%87%BB_%E9%95%BF%E6%8C%89_%E5%A4%9A%E5%87%BB)
+  - [如何实现ESP32的mbedtls获取天气预报](https://github.com/xiaolongba/wireless-tech/wiki/%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0ESP32%E7%9A%84mbedtls%E8%8E%B7%E5%8F%96%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5)
