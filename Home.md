@@ -14,5 +14,3 @@
 - [初识Nordic 52840](https://github.com/xiaolongba/wireless-tech/wiki/%E5%88%9D%E8%AF%86Nordic-52840)
 
 ## 基础篇
-
-## 源码
